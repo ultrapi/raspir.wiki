@@ -6,8 +6,7 @@ The input is a simple file with two columns: timing in microseconds and IR lamp 
 
 Input files can be created by running raspir in sample mode and connect a remote control with cables directly between the remote controls IR LED lamp and one of the GPIO inputs, the voltage level over IR diode usually about 1.3V appear to be acceptable to detect the IR LED on/off state. The raspberry PI model B is fast enough to sample and send for the Mitsubishi heat pump tested. PI Zero has not been tested but should probably work. 
 
-[[images/gpio_led_circuit.png]]
-![GPIO LED Circuit](gpio_led_circuit.png)
+[[https://github.com/username/repository/ultrapi/master/images/gpio_led_circuit.png|alt=GPIO LED Circuit]]
 
 A test flag -t is available to measure the timing error when sending data, and even if max error appear to stay between 20-50 microseconds and average error below 1 microsecond I never experienced a failing send data. While sending the data the process use highest available priority.
 
