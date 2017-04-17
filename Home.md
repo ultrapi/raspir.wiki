@@ -28,12 +28,18 @@ To use the result file heat_10C.txt to send the same sequence on GPIO pin 21:
 The above method is generic as it sample all timings and it may work for any remote control.
 
 For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sampling using -d flag:
->sudo ./raspir -std -p 17 -o heat_10C.txt
+>sudo ./raspir -std -p 17
 
 >23CB26010020480030800000000008200055
 
 And the hex code can be used to send a command via GPIO:
 >sudo ./raspir -std -p 21 -h 23CB26010020480030800000000008200055
+
+The hex code can also be extracted from sample file, or a sample file can be generated from hex code:
+>sudo ./raspir -d -i heat_10C.txt
+
+>sudo ./raspir -o heat_10C.txt -h 23CB26010020480030800000000008200055
+
 
 A simple java gui example is available for Mitsubishi heatpump in project jraspir
 
