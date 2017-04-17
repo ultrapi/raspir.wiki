@@ -40,6 +40,10 @@ The hex code can also be extracted from sample file, or a sample file can be gen
 
 >sudo ./raspir -o heat_10C.txt -h 23CB26010020480030800000000008200055
 
+This very simple C program may be interesting three reasons:
+1. It has been [claimed](https://www.stavros.io/posts/how-turn-your-raspberry-pi-infrared-remote-control/) that this method cannot be used.
+2. The IR toy has a [bug](https://github.com/crleblanc/PyIrToy/issues/2) and cost over 10X more than components needed for raspir
+3. It may be possible to use for any IR remote as the protocol and timing is sampled
 
 A simple java gui example is available for Mitsubishi heatpump in project jraspir
 
