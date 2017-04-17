@@ -13,7 +13,8 @@ The IR diode is connected with a resistor directly to any 3.3V GPIO pin and the 
 R may be 33 Ohm if IR diode is 1.3V and 150mA, raspberry PI appear to deliver up to about 50mA.
 
 ### Sampling
-Sampling the IR code from remote control can be done using direct connection between IR diode and GPIO input. The input specification says that about 2V is required but it appear to detect LED on correctly even with the LED voltage of about 1.3V. 
+Sampling the IR code from remote control can be done using direct connection between IR diode and GPIO input. The input specification says that about 2V is required but it appear to detect LED on correctly even with the LED voltage of about 1.3V.
+ 
 [[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_back.png|alt=LED sample wiring back]]   [[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_front.png|alt=LED sample wiring front]]
 
 This high-precision cable artwork was used to sample codes from a Mitsubishi Electric MSZ-FH35VE heat pump remote control sending 18 bytes of code twice for each command. In the picture above the diode is connected to Gnd and GPIO pin 17.
