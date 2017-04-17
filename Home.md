@@ -13,4 +13,25 @@ The IR diode is connected with a resistor directly to any 3.3V GPIO pin and the 
 R may be 33 Ohm if IR diode is 1.3V and 150mA, raspberry PI appear to deliver up to about 50mA.
 
 ### Sampling
+Sampling the IR code from remote control can be done using direct connection between IR diode and GPIO input. The input specification says that about 2V is required but it appear to detect LED on correctly even with the LED voltage of about 1.3V. 
+[[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_back.png|alt=LED sample wiring back]]   [[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_front.png|alt=LED sample wiring front]]
+
+This high-precision cable artwork was used to sample codes from a Mitsubishi Electric MSZ-FH35VE heat pump remote control sending 18 bytes of code twice for each command. In the picture above the diode is connected to Gnd and GPIO pin 17.
+
+To sample on pin 17 and waiting for trig use this command and then press button on remote control:
+>sudo ./raspir -st -p 17 -o heat_10C.txt
+
+To use the result file heat_10C.txt to send the same sequence on GPIO pin 21:
+>sudo ./raspir -p 21 -i heat_10C.txt
+
+The above method is generic as it sample all timings and it may work for any remote control.
+
+For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sampling using -d flag:
+>sudo ./raspir -std -p 17 -o heat_10C.txt
+23CB26010020480030800000000008200055
+
+And the hex code can be used to send a command via GPIO:
+>sudo ./raspir -std -p 21 -h 23CB26010020480030800000000008200055
+
+A simple java gui example is available for Mitsubishi heatpump in project jraspir
 
