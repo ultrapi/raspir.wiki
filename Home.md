@@ -1,4 +1,4 @@
-raspir is a simple C program to send IR codes to remote controlled devices.
+**raspir** is a simple C program to send IR codes to remote controlled devices.
 
 The input is a simple text file with two columns: timing in microseconds and IR lamp on/off state
 
@@ -12,7 +12,7 @@ The IR diode is connected with a resistor directly to any 3.3V GPIO pin and the 
 
 R may be 33 Ohm if IR diode is 1.3V and 150mA, raspberry PI appear to deliver up to about 50mA.
 
-### Sampling
+### Sampling and sending
 Sampling the IR code from remote control can be done using direct connection between IR diode and GPIO input. The input specification says that about 2V is required but it appear to detect LED on correctly even with the LED voltage of about 1.3V.
  
 [[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_back.png|alt=LED sample wiring back]]   [[https://github.com/ultrapi/raspir/blob/master/images/led_to_gpio_wire_sampling_front.png|alt=LED sample wiring front]]
@@ -40,6 +40,7 @@ The hex code can also be extracted from sample file, or a sample file can be gen
 
 >sudo ./raspir -o heat_10C.txt -h 23CB26010020480030800000000008200055
 
+### Motivation
 This very simple C program may be interesting three reasons:
 1. It has been [claimed](https://www.stavros.io/posts/how-turn-your-raspberry-pi-infrared-remote-control/) that this method cannot be used.
 2. The IR toy has a [bug](https://github.com/crleblanc/PyIrToy/issues/2) and cost over 10X more than components needed for raspir
