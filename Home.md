@@ -41,6 +41,10 @@ The hex code can be decoded from a sample file:
 A sample file can be generated from hex code:
 >sudo ./raspir -h 23CB26010020480030800000000008200055 -o heat_10C.txt 
 
+### Requirements and build
+Install Wiring Pi: [http://wiringpi.com/download-and-install/](http://wiringpi.com/download-and-install/)
+Run script ./compile.sh to compile raspir
+
 ### Motivation
 This very simple C program may be interesting for four reasons:
 1. It has been [claimed](https://www.stavros.io/posts/how-turn-your-raspberry-pi-infrared-remote-control/) that this method cannot be used.
