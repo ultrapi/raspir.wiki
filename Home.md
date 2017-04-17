@@ -29,6 +29,7 @@ The above method is generic as it sample all timings and it may work for any rem
 
 For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sampling using -d flag:
 >sudo ./raspir -std -p 17 -o heat_10C.txt
+
 >23CB26010020480030800000000008200055
 
 And the hex code can be used to send a command via GPIO:
