@@ -27,7 +27,7 @@ To use the result file heat_10C.txt to send the same sequence on GPIO pin 21:
 
 The above method is generic as it sample all timings and it may work for any remote control.
 
-For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sampling using -d flag:
+For the Mitsubishi heatpump the 18 byte hex-code can be decoded at sampling using -d flag:
 >sudo ./raspir -std -p 17
 
 >23CB26010020480030800000000008200055
@@ -35,14 +35,14 @@ For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sa
 And the hex code can be used to send a command via GPIO:
 >sudo ./raspir -p 21 -h 23CB26010020480030800000000008200055
 
-The hex code can be extracted from a sample file:
+The hex code can be decoded from a sample file:
 >sudo ./raspir -d -i heat_10C.txt
 
 A sample file can be generated from hex code:
->sudo ./raspir -o heat_10C.txt -h 23CB26010020480030800000000008200055
+>sudo ./raspir -h 23CB26010020480030800000000008200055 -o heat_10C.txt 
 
 ### Motivation
-This very simple C program may be interesting for three reasons:
+This very simple C program may be interesting for four reasons:
 1. It has been [claimed](https://www.stavros.io/posts/how-turn-your-raspberry-pi-infrared-remote-control/) that this method cannot be used.
 2. The IR toy has a [bug](https://github.com/crleblanc/PyIrToy/issues/2) and cost over 10X more than components needed for raspir
 3. It may be possible to use for any IR remote as the protocol and timing is sampled
