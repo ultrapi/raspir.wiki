@@ -33,11 +33,12 @@ For the Mitsubishi heatpump protocol the 18 byte hex-code can be extracted at sa
 >23CB26010020480030800000000008200055
 
 And the hex code can be used to send a command via GPIO:
->sudo ./raspir -std -p 21 -h 23CB26010020480030800000000008200055
+>sudo ./raspir -p 21 -h 23CB26010020480030800000000008200055
 
-The hex code can also be extracted from sample file, or a sample file can be generated from hex code:
+The hex code can be extracted from a sample file:
 >sudo ./raspir -d -i heat_10C.txt
 
+A sample file can be generated from hex code:
 >sudo ./raspir -o heat_10C.txt -h 23CB26010020480030800000000008200055
 
 ### Motivation
