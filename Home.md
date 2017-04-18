@@ -8,7 +8,7 @@ A test flag -t is available to measure the timing error when sending data. Even 
 
 The IR diode is connected with a resistor directly to any 3.3V GPIO pin and the power works at a distance of about 4 meter. Most digital cameras and smartphones can be used to verify that the IR lamp is sending data, as digital cameras usually detect IR light.
 
-[[https://github.com/ultrapi/raspir/blob/master/images/gpio_led_circuit.png|alt=GPIO LED Circuit]]
+[[https://github.com/ultrapi/raspir/blob/master/images/gpio_led_circuit.png|alt=GPIO LED Circuit]][[https://github.com/ultrapi/raspir/blob/master/images/gpio_led_resistor.png|alt=GPIO LED-Resistor]]
 
 R may be 33 Ohm if IR diode is 1.3V and 150mA, raspberry PI appear to deliver up to about 50mA.
 
