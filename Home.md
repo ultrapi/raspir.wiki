@@ -56,5 +56,5 @@ This very simple C program may be interesting for four reasons:
 ### GUI
 A simple java gui example is available for Mitsubishi heatpump in project [jraspir](https://github.com/ultrapi/jraspir)
 
-[[https://github.com/ultrapi/jraspir/blob/master/images/jraspir_screenshot.png|alt=GPIO LED Circuit]]
+[[https://github.com/ultrapi/jraspir/blob/master/images/jraspir_screenshot.png|alt=GUI Example]]
 
