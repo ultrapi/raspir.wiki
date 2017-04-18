@@ -54,5 +54,7 @@ This very simple C program may be interesting for four reasons:
 4. Most geeks already has the components at home: IR LED and a a resistor
 
 ### GUI
-A simple java gui example is available for Mitsubishi heatpump in project jraspir
+A simple java gui example is available for Mitsubishi heatpump in project [jraspir](https://github.com/ultrapi/jraspir)
+
+[[https://github.com/ultrapi/jraspir/blob/master/images/jraspir_screenshot.png|alt=GPIO LED Circuit]]
 
